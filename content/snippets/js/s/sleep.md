@@ -9,7 +9,7 @@ listed: true
 dateModified: 2024-01-05
 ---
 
-JavaScript **doesn't have a built-in sleep function**, which is probably a good idea considering how much trouble it could cause if used incorrectly. The closest equivalent is the `setTimeout()` function, but there are other, less common ways to implement a function that will pause execution for a specified amount of time.
+JavaScript **doesn't have a built-in sleep function**, which is probably a good idea considering how much trouble it could cause if used incorrectly. The closest equivalent is the `setTimeout()` function, but there are also other, less common ways to implement a function that pauses execution for a specified amount of time.
 
 ## Using `setTimeout()`
 
